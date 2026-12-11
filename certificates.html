@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Yutuqlar — Masharipov Mashribjon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="main.css">
+  <style>
+    .certs-header { padding: 180px 6% 80px; text-align: center; }
+    .certs-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; padding: 0 6% 120px; }
+    .cert-card { background: var(--card-bg); border: 1px solid var(--stroke); border-radius: 4px; overflow: hidden; transition: var(--transition); cursor: pointer; }
+    .cert-card:hover { border-color: var(--gold); transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+    .cert-img { width: 100%; aspect-ratio: 1.4; overflow: hidden; position: relative; }
+    .cert-img img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition); }
+    .cert-card:hover .cert-img img { transform: scale(1.1); }
+    .cert-content { padding: 40px; }
+    .cert-tag { font-size: 11px; color: var(--gold); text-transform: uppercase; letter-spacing: 2px; font-weight: 700; margin-bottom: 10px; display: block; }
+    .cert-title { font-size: 24px; margin-bottom: 15px; }
+    .cert-desc { color: var(--text-muted); font-size: 15px; }
+
+    #modal { position: fixed; inset: 0; background: rgba(0,0,0,0.95); display: none; align-items: center; justify-content: center; z-index: 2000; padding: 40px; }
+    .modal-img { max-width: 90%; max-height: 90%; object-fit: contain; }
+    .close-modal { position: absolute; top: 40px; right: 40px; color: #fff; font-size: 40px; cursor: pointer; background: none; border: none; }
+
+    @media (max-width: 768px) { .certs-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-content"><div class="loader-text">ACHIEVEMENTS</div></div>
+    <div class="loader-line"></div>
+  </div>
+
+  <!-- CURSOR -->
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <nav id="navbar" class="scrolled">
+    <a href="index.html" class="logo syne">M.</a>
+    <ul class="nav-links" id="nav-links-c">
+      <li><a href="index.html#about">Haqida</a></li>
+      <li><a href="index.html#services">Xizmatlar</a></li>
+      <li><a href="projects.html">Loyihalar</a></li>
+      <li><a href="certificates.html" style="color: var(--gold);">Yutuqlar</a></li>
+      <li><a href="index.html#contact">Aloqa</a></li>
+    </ul>
+    <button class="menu-btn syne" id="menu-btn-c"><span>//</span></button>
+  </nav>
+
+  <header class="certs-header">
+    <span class="section-tag reveal">Mening Muvaffaqiyatlarim</span>
+    <h1 class="section-title reveal">Faxriy <span class="gold">Sertifikatlar</span></h1>
+  </header>
+
+  <main class="certs-grid">
+    <div class="cert-card reveal" onclick="openModal('sertificat.jpg')">
+      <div class="cert-img"><img src="sertificat.jpg" alt="Certification 1"></div>
+      <div class="cert-content">
+        <span class="cert-tag">Strategic Leadership</span>
+        <h3 class="cert-title">Xalqaro Biznes Strategiya</h3>
+        <p class="cert-desc">Global bozorlarda biznes jarayonlarini boshqarish va optimallashtirish bo'yicha yuqori darajadagi malaka sertifikati.</p>
+      </div>
+    </div>
+    <div class="cert-card reveal" onclick="openModal('setificat.png')">
+      <div class="cert-img"><img src="setificat.png" alt="Certification 2"></div>
+      <div class="cert-content">
+        <span class="cert-tag">Innovation Management</span>
+        <h3 class="cert-title">Raqamli Transformatsiya Mutaxassisi</h3>
+        <p class="cert-desc">Yangi texnologiyalarni amaldagi biznes modellarga tatbiq etish va natijalarni yaxshilash bo'yicha professional diplom.</p>
+      </div>
+    </div>
+    <!-- Add more cards as needed -->
+  </main>
+
+  <div id="modal" onclick="closeModal()">
+    <button class="close-modal">&times;</button>
+    <img id="modal-img-el" class="modal-img" src="" alt="Zoomed">
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-bottom">
+      <p>© 2026 Masharipov Mashribjon. Barcha huquqlar himoyalangan.</p>
+      <div class="social-links">
+        <a href="https://t.me/Masharipov_Mashribjon" target="_blank" class="social-link">Tg</a>
+        <a href="https://instagram.com" target="_blank" class="social-link">In</a>
+        <a href="https://linkedin.com" target="_blank" class="social-link">Li</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // CURSOR
+    const cursor = document.getElementById('cursor');
+    const follower = document.getElementById('cursor-follower');
+    document.addEventListener('mousemove', (e) => {
+      cursor.style.left = e.clientX + 'px'; cursor.style.top = e.clientY + 'px';
+      setTimeout(() => { follower.style.left = e.clientX + 'px'; follower.style.top = e.clientY + 'px'; }, 50);
+    });
+
+    document.querySelectorAll('a, button, .cert-card').forEach(el => {
+      el.addEventListener('mouseenter', () => {
+        cursor.style.transform = 'translate(-50%, -50%) scale(4)'; cursor.style.background = 'rgba(212, 175, 55, 0.2)';
+        follower.style.transform = 'translate(-50%, -50%) scale(1.5)';
+      });
+      el.addEventListener('mouseleave', () => {
+        cursor.style.transform = 'translate(-50%, -50%) scale(1)'; cursor.style.background = 'var(--gold)';
+        follower.style.transform = 'translate(-50%, -50%) scale(1)';
+      });
+    });
+
+    // LOADER
+    window.addEventListener('load', () => { setTimeout(() => { document.getElementById('loader').classList.add('loader-hidden'); }, 1000); });
+
+    // MOBILE MENU
+    const menuBtnC = document.getElementById('menu-btn-c');
+    const navLinksC = document.getElementById('nav-links-c');
+    if (menuBtnC) {
+      menuBtnC.onclick = () => {
+        navLinksC.classList.toggle('active');
+        menuBtnC.innerHTML = navLinksC.classList.contains('active') ? '<span>X</span>' : '<span>//</span>';
+      };
+      navLinksC.querySelectorAll('a').forEach(link => {
+        link.onclick = () => { navLinksC.classList.remove('active'); menuBtnC.innerHTML = '<span>//</span>'; };
+      });
+    }
+
+    // REVEAL
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('active'); } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    // MODAL
+    function openModal(src) {
+      const modal = document.getElementById('modal');
+      const modalImg = document.getElementById('modal-img-el');
+      modal.style.display = 'flex';
+      modalImg.src = src;
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModal() {
+      const modal = document.getElementById('modal');
+      modal.style.display = 'none';
+      document.body.style.overflow = 'auto';
+    }
+  </script>
+</body>
+</html>

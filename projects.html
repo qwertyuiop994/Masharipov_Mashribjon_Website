@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Barcha Loyihalar — Masharipov Mashribjon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="main.css">
+  <style>
+    .projects-header { padding: 180px 6% 80px; text-align: center; }
+    .projects-container { padding: 0 6% 120px; }
+    .projects-filter { display: flex; gap: 20px; justify-content: center; margin-bottom: 80px; flex-wrap: wrap; }
+    .filter-btn { padding: 12px 28px; background: var(--glass); border: 1px solid var(--stroke); color: var(--text-muted); cursor: pointer; text-transform: uppercase; font-size: 12px; letter-spacing: 2px; font-weight: 600; border-radius: 30px; transition: var(--transition); }
+    .filter-btn.active, .filter-btn:hover { background: var(--gold); border-color: var(--gold); color: #000; box-shadow: 0 10px 20px rgba(212, 175, 55, 0.2); }
+    
+    .projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+    .project-card { 
+      background: var(--card-bg); border: 1px solid var(--stroke); border-radius: 4px; overflow: hidden;
+      transition: var(--transition); position: relative; cursor: pointer;
+    }
+    .project-card:hover { transform: translateY(-10px); border-color: var(--gold); }
+    .project-img { width: 100%; aspect-ratio: 16/10; overflow: hidden; }
+    .project-img img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition); }
+    .project-card:hover .project-img img { transform: scale(1.1); filter: brightness(0.7); }
+    
+    .project-content { padding: 30px; }
+    .project-cat { color: var(--gold); font-size: 11px; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; margin-bottom: 10px; display: block; }
+    .project-title { font-size: 20px; margin-bottom: 15px; transition: var(--transition); }
+    .project-card:hover .project-title { color: var(--gold); }
+    .project-desc { color: var(--text-muted); font-size: 14px; margin-bottom: 20px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; line-clamp: 3; overflow: hidden; }
+    .project-link { color: var(--text); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; border-bottom: 1px solid var(--gold); padding-bottom: 5px; text-decoration: none; }
+
+    @media (max-width: 1024px) { .projects-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 768px) { .projects-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-content"><div class="loader-text">WORKS</div></div>
+    <div class="loader-line"></div>
+  </div>
+
+  <!-- CURSOR -->
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <nav id="navbar" class="scrolled">
+    <a href="index.html" class="logo syne">M.</a>
+    <ul class="nav-links" id="nav-links-p">
+      <li><a href="index.html#about">Haqida</a></li>
+      <li><a href="index.html#services">Xizmatlar</a></li>
+      <li><a href="projects.html" style="color: var(--gold);">Loyihalar</a></li>
+      <li><a href="index.html#certificates">Yutuqlar</a></li>
+      <li><a href="index.html#contact">Aloqa</a></li>
+    </ul>
+    <button class="menu-btn syne" id="menu-btn-p"><span>//</span></button>
+  </nav>
+
+  <header class="projects-header">
+    <span class="section-tag reveal">Portfolio Portfolio</span>
+    <h1 class="section-title reveal">Barcha <span class="gold">Loyihalar</span></h1>
+  </header>
+
+  <main class="projects-container">
+    <div class="projects-filter reveal">
+      <button class="filter-btn active">Hammasi</button>
+      <button class="filter-btn">Biznes</button>
+      <button class="filter-btn">Texnologiya</button>
+      <button class="filter-btn">Marketing</button>
+      <button class="filter-btn">Real Estate</button>
+    </div>
+    <div class="projects-grid" id="projects-grid">
+      <!-- Injected by JS -->
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-bottom">
+      <p>© 2026 Masharipov Mashribjon. Barcha huquqlar himoyalangan.</p>
+      <div class="social-links">
+        <a href="https://t.me/Masharipov_Mashribjon" target="_blank" class="social-link">Tg</a>
+        <a href="https://instagram.com" target="_blank" class="social-link">In</a>
+        <a href="https://linkedin.com" target="_blank" class="social-link">Li</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // CURSOR
+    const cursor = document.getElementById('cursor');
+    const follower = document.getElementById('cursor-follower');
+    document.addEventListener('mousemove', (e) => {
+      cursor.style.left = e.clientX + 'px'; cursor.style.top = e.clientY + 'px';
+      setTimeout(() => { follower.style.left = e.clientX + 'px'; follower.style.top = e.clientY + 'px'; }, 50);
+    });
+
+    document.querySelectorAll('a, button').forEach(el => {
+      el.addEventListener('mouseenter', () => {
+        cursor.style.transform = 'translate(-50%, -50%) scale(4)'; cursor.style.background = 'rgba(212, 175, 55, 0.2)';
+      });
+      el.addEventListener('mouseleave', () => {
+        cursor.style.transform = 'translate(-50%, -50%) scale(1)'; cursor.style.background = 'var(--gold)';
+      });
+    });
+
+    // LOADER
+    window.addEventListener('load', () => { setTimeout(() => { document.getElementById('loader').classList.add('loader-hidden'); }, 1000); });
+
+    // MOBILE MENU
+    const menuBtnP = document.getElementById('menu-btn-p');
+    const navLinksP = document.getElementById('nav-links-p');
+    if (menuBtnP) {
+      menuBtnP.onclick = () => {
+        navLinksP.classList.toggle('active');
+        menuBtnP.innerHTML = navLinksP.classList.contains('active') ? '<span>X</span>' : '<span>//</span>';
+      };
+      navLinksP.querySelectorAll('a').forEach(link => {
+        link.onclick = () => { navLinksP.classList.remove('active'); menuBtnP.innerHTML = '<span>//</span>'; };
+      });
+    }
+
+    // REVEAL
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('active'); } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    // PROJECTS DATA (Extended)
+    const projects = [
+      { title: "Global FinTech Hub", cat: "Biznes", desc: "Bank tizimini raqamlashtirish va mijozlar tajribasini yaxshilash bo'yicha global loyiha.", img: "https://picsum.photos/seed/p1/800/600" },
+      { title: "AI Medical Analysis", cat: "Texnologiya", desc: "Sog'liqni saqlash sohasida sun'iy intellekt orqali tashxis qo'yish tizimi.", img: "https://picsum.photos/seed/p2/800/600" },
+      { title: "EduConnect Online", cat: "Texnologiya", desc: "Masofaviy ta'limni yangi darajaga olib chiquvchi interaktiv platforma.", img: "https://picsum.photos/seed/p3/800/600" },
+      { title: "Luxury Real Estate", cat: "Real Estate", desc: "Premium ko'chmas mulk bozorida brending va sotuv strategiyasi.", img: "https://picsum.photos/seed/p4/800/600" },
+      { title: "E-Commerce System", cat: "Texnologiya", desc: "Bozorlarni birlashtiruvchi global savdo platformasi arxitekturasi.", img: "https://picsum.photos/seed/p5/800/600" },
+      { title: "Smart City Traffic", cat: "Biznes", desc: "Shahar transport oqimini AI yordamida optimallashtirish.", img: "https://picsum.photos/seed/p6/800/600" },
+      { title: "Digital Banking", cat: "Biznes", desc: "Next-gen mobil bank xizmatlari va xavfsizlik tizimi.", img: "https://picsum.photos/seed/p7/800/600" },
+      { title: "Brand Identity", cat: "Marketing", desc: "Global brendlar uchun vizual va strategik identifikatsiya.", img: "https://picsum.photos/seed/p8/800/600" },
+      { title: "Creative Space", cat: "Real Estate", desc: "Coworking va ijodiy studiyalar uchun zamonaviy dizayn.", img: "https://picsum.photos/seed/p9/800/600" },
+      { title: "Cloud ERP", cat: "Texnologiya", desc: "Kichik va o'rta biznes uchun bulutli boshqaruv tizimi.", img: "https://picsum.photos/seed/p10/800/600" }
+    ];
+
+    const grid = document.getElementById('projects-grid');
+    function renderProjects(filter = 'Hammasi') {
+      grid.innerHTML = '';
+      projects.filter(p => filter === 'Hammasi' || p.cat === filter).forEach((p, idx) => {
+        const uniqueID = (idx + 1).toString().padStart(3, '0');
+        const card = document.createElement('a');
+        card.href = 'https://t.me/Masharipov_Mashribjon'; // 404 muammosini hal qilish uchun Telegram havolasi
+        card.target = '_blank';
+        card.style.textDecoration = 'none';
+        card.className = 'project-card reveal active';
+        card.innerHTML = `
+          <div class="project-img"><img src="${p.img}" alt="${p.title}" loading="lazy"></div>
+          <div class="project-content">
+            <span class="project-cat">${p.cat}</span>
+            <h3 class="project-title" style="color: var(--text);">${p.title}</h3>
+            <p class="project-desc">${p.desc}</p>
+            <span class="project-link" style="display: inline-block;">Loyihani ko'rish →</span>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+    renderProjects();
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active'); renderProjects(btn.textContent);
+      });
+    });
+  </script>
+</body>
+</html>

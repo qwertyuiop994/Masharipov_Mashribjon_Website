@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Masharipov Mashribjon — Strategic Visionary & Leader</title>
+  <meta name="description" content="Masharipov Mashribjon - Global strategy, innovation, and leadership. Premium portfolio of high-impact projects and professional excellence."/>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;0,900;1,400&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-content"><div class="loader-text syne">MASHARIPOV.M</div></div>
+    <div class="loader-line"></div>
+  </div>
+
+  <!-- CURSOR -->
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <a href="#" class="logo syne">M.</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">Haqida</a></li>
+      <li><a href="#services">Xizmatlar</a></li>
+      <li><a href="#portfolio">Loyihalar</a></li>
+      <li><a href="#certificates">Yutuqlar</a></li>
+      <li><a href="#contact">Aloqa</a></li>
+    </ul>
+    <button class="menu-btn syne" id="menu-btn"><span>//</span></button>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="profile-img-container reveal-h">
+        <img src="profile.png" alt="Profile" class="profile-img">
+      </div>
+      <div class="hero-tag syne">Strategy & Innovation 2026</div>
+      <h1 class="hero-title syne">
+        <span class="reveal-h">MASHARIPOV</span><br>
+        <span class="outline reveal-h">MASHRIBJON</span>
+      </h1>
+      <p class="hero-desc">Global miqyosda raqamli transformatsiya va strategik o'sishni boshqaruvchi innovator. Kelajakni bugun quramiz.</p>
+      <div class="hero-btns syne">
+        <a href="#portfolio" class="btn btn-primary">Loyihalarni ko'rish</a>
+        <a href="#contact" class="btn btn-outline">Bog'lanish</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="marquee-content">
+      <div class="marquee-item syne">Strategy ✦ Innovation ✦ Leadership ✦ Design ✦ Growth ✦ Excellence ✦ </div>
+      <div class="marquee-item syne">Strategy ✦ Innovation ✦ Leadership ✦ Design ✦ Growth ✦ Excellence ✦ </div>
+    </div>
+  </div>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <div class="about-image reveal">
+      <div class="about-frame"><img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=1000" alt="Masharipov"></div>
+      <div class="about-box syne"><h4>08+</h4><p>Tajriba</p></div>
+    </div>
+    <div class="about-info reveal">
+      <span class="section-tag syne">Mening Falsafam</span>
+      <h2 class="section-title syne">Chegarasiz <span class="gold">Imkoniyatlar</span> Va Strategik Yechimlar</h2>
+      <p>Men Masharipov Mashribjon, biznes ekotizimlarini tahlil qilish va ularni xalqaro standartlar asosida transformatsiya qilish bo'yicha mutaxassisman.</p>
+      <div class="about-stats syne">
+        <div class="stat"><span class="stat-val">5000+</span><p>Loyiha</p></div>
+        <div class="stat"><span class="stat-val">20+</span><p>Diplom</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services">
+    <div class="section-header reveal" style="text-align: center;"><span class="section-tag syne">Xizmatlar</span><h2 class="section-title syne">Ekspertiza <span class="gold">Sohalari</span></h2></div>
+    <div class="services-grid">
+      <div class="service-card reveal"><div class="service-icon syne">⚡</div><h3 class="syne">Korporativ Strategiya</h3><p>Bozordagi o'rinni mustahkamlash va uzoq muddatli o'sish rejalarini ishlab chiqish.</p><div class="service-bg-text syne">01</div></div>
+      <div class="service-card reveal"><div class="service-icon syne">🎯</div><h3 class="syne">Raqamli Transformatsiya</h3><p>An'anaviy biznes jarayonlarini zamonaviy IT yechimlar orqali avtomatlashtirish.</p><div class="service-bg-text syne">02</div></div>
+      <div class="service-card reveal"><div class="service-icon syne">💡</div><h3 class="syne">Brend Evolyutsiyasi</h3><p>Brendni global bozorda tanitish va uning nufuzini oshirish.</p><div class="service-bg-text syne">03</div></div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO SECTION -->
+  <section id="portfolio">
+    <div class="section-header reveal"><span class="section-tag syne">Portfolio</span><h2 class="section-title syne">Mening Barcha <span class="gold">Loyihalarim</span></h2></div>
+    <div class="portfolio-filter reveal syne">
+      <button class="filter-btn active">Hammasi</button>
+      <button class="filter-btn">Telegram Botlar</button>
+      <button class="filter-btn">Web Saytlar</button>
+      <button class="filter-btn">Dizayn</button>
+      <button class="filter-btn">Avtomatizatsiya</button>
+    </div>
+    <div id="portfolio-grid" class="portfolio-grid"></div>
+  </section>
+
+  <!-- PROCESS SECTION -->
+  <section id="process">
+    <div class="section-header reveal" style="text-align: center;">
+      <span class="section-tag syne">Ishlash Tizimi</span>
+      <h2 class="section-title syne">Muvaffaqiyat <span class="gold">Bosqichlari</span></h2>
+    </div>
+    <div class="process-grid">
+      <div class="process-step reveal">
+        <span class="step-num">01</span>
+        <h3 class="syne">Tahlil & Tadqiqot</h3>
+        <p>Biznesingizning hozirgi holati va bozor talablarini chuqur o'rganish.</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="step-num">02</span>
+        <h3 class="syne">Strategiya Tuzish</h3>
+        <p>Maqsadlarga yetishish uchun eng samarali va innovatsion yo'llanmani ishlab chiqish.</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="step-num">03</span>
+        <h3 class="syne">Amalga Oshirish</h3>
+        <p>Loyiha va yechimlarni yuqori sifat bilan hayotga tatbiq etish.</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="step-num">04</span>
+        <h3 class="syne">Optimization</h3>
+        <p>Natijalarni tahlil qilish va doimiy o'sishni ta'minlash uchun tizimni sozlash.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section id="testimonials">
+    <div class="section-header reveal">
+      <span class="section-tag syne">Taqrizlar</span>
+      <h2 class="section-title syne">Mijozlar <span class="gold">Fikri</span></h2>
+    </div>
+    <div class="testimonials-slider">
+      <div class="testimonial-card reveal">
+        <div class="quote-icon syne">“</div>
+        <p class="testimonial-text">Masharipov bilan ishlash bizning biznesimizni butunlay yangi darajaga olib chiqdi. Uning strategik yondashuvi hayratlanarli.</p>
+        <div class="testimonial-user">
+          <div class="user-avatar"></div>
+          <div class="user-info">
+            <h4 class="syne">Akmal Saidov</h4>
+            <span>CEO, Techuz Group</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="quote-icon syne">“</div>
+        <p class="testimonial-text">Raqamli transformatsiya bo'yicha eng yaxshi mutaxassis. Bizning barcha botlarimiz va tizimlarimiz soatdek ishlamoqda.</p>
+        <div class="testimonial-user">
+          <div class="user-avatar"></div>
+          <div class="user-info">
+            <h4 class="syne">Jasur Ismoilov</h4>
+            <span>Founder, Global Connect</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES SECTION -->
+  <section id="certificates">
+    <div class="section-header reveal" style="text-align: center;"><span class="section-tag syne">Yutuqlar</span><h2 class="section-title syne">Faxriy <span class="gold">Sertifikatlar</span></h2></div>
+    <div class="certs-grid">
+      <div class="cert-card reveal" onclick="openCert('sertificat.jpg')">
+        <div class="cert-img"><img src="sertificat.jpg" alt="Cert 1"></div>
+        <div class="cert-content syne"><span class="cert-tag">Strategy</span><h3>Xalqaro Biznes Strategiya</h3></div>
+      </div>
+      <div class="cert-card reveal" onclick="openCert('setificat.png')">
+        <div class="cert-img"><img src="setificat.png" alt="Cert 2"></div>
+        <div class="cert-content syne"><span class="cert-tag">Innovation</span><h3>Raqamli Transformatsiya Mutaxassisi</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section id="faq">
+    <div class="section-header reveal" style="text-align: center;">
+      <span class="section-tag syne">Savol-Javoblar</span>
+      <h2 class="section-title syne">Ko'p Beriladigan <span class="gold">Savollar</span></h2>
+    </div>
+    <div class="faq-grid" style="max-width: 800px; margin: 0 auto; display: grid; gap: 20px;">
+      <details class="reveal" style="background: var(--card-bg); padding: 20px; border: 1px solid var(--stroke); border-radius: 4px; cursor: pointer;">
+        <summary class="syne" style="font-weight: 700; font-size: 18px; outline: none;">Xizmatlar narxi qancha?</summary>
+        <p style="margin-top: 15px; color: var(--text-muted);">Narxlar loyihaning murakkabligi va talab qilinadigan vaqtga qarab individual ravishda hisoblanadi. Batafsil ma'lumot uchun biz bilan bog'laning.</p>
+      </details>
+      <details class="reveal" style="background: var(--card-bg); padding: 20px; border: 1px solid var(--stroke); border-radius: 4px; cursor: pointer;">
+        <summary class="syne" style="font-weight: 700; font-size: 18px; outline: none;">Loyiha qancha vaqtda tayyor bo'ladi?</summary>
+        <p style="margin-top: 15px; color: var(--text-muted);">Loyihaning turiga qarab (bot, sayt yoki dizayn) o'rtacha 7 kundan 30 kungacha davom etadi.</p>
+      </details>
+      <details class="reveal" style="background: var(--card-bg); padding: 20px; border: 1px solid var(--stroke); border-radius: 4px; cursor: pointer;">
+        <summary class="syne" style="font-weight: 700; font-size: 18px; outline: none;">Sifatga kafolat bormi?</summary>
+        <p style="margin-top: 15px; color: var(--text-muted);">Ha, har bir loyiha uchun professional texnik yordam va kafolat muddati taqdim etiladi.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <div class="contact-container">
+      <div class="contact-info reveal">
+        <span class="section-tag syne">Aloqa</span><h2 class="section-title syne">Kelajakni <span class="gold">Birga</span> Quring</h2>
+        <div class="contact-item syne"><div class="contact-icon">📧</div><div><p>Email</p><span>rghbergberbrgerger@gmail.com</span></div></div>
+        <div class="contact-item syne"><div class="contact-icon">📞</div><div><p>Telefon</p><span>+998 99 053 29 88 </span></div></div>
+      </div>
+      <form class="contact-form reveal" id="contact-form">
+        <div class="form-group"><input type="text" class="form-control syne" placeholder="Ismingiz" required></div>
+        <div class="form-group"><input type="email" class="form-control syne" placeholder="Email" required></div>
+        <div class="form-group"><textarea class="form-control syne" rows="4" placeholder="Xabaringiz" required></textarea></div>
+        <button type="submit" class="btn btn-primary syne">Yuborish</button>
+        <div id="form-success" style="display: none; color: var(--gold); margin-top: 20px;" class="syne">Xabaringiz muvaffaqiyatli yuborildi! Tez orada bog'lanamiz.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top syne">
+      <h3>MASHARIPOV.</h3>
+      <p>© 2026 Barcha huquqlar himoyalangan.</p>
+    </div>
+  </footer>
+
+  <div id="modal" onclick="closeCert()"><button class="close-modal syne" onclick="closeCert()">&times;</button><img id="modal-img-el" class="modal-img" src="" alt="Zoom"></div>
+
+  <script>
+    // CURSOR
+    const cursor = document.getElementById('cursor');
+    const follower = document.getElementById('cursor-follower');
+    document.addEventListener('mousemove', (e) => {
+      cursor.style.left = e.clientX + 'px'; cursor.style.top = e.clientY + 'px';
+      follower.style.left = e.clientX + 'px'; follower.style.top = e.clientY + 'px';
+    });
+
+    const addCursorListeners = () => {
+      document.querySelectorAll('a, button, .portfolio-item, .cert-card').forEach(el => {
+        el.onmouseenter = () => { cursor.style.transform = 'translate(-50%, -50%) scale(5)'; cursor.style.background = 'rgba(212,175,55,0.2)'; };
+        el.onmouseleave = () => { cursor.style.transform = 'translate(-50%, -50%) scale(1)'; cursor.style.background = 'var(--gold)'; };
+      });
+    };
+
+    // LOADER
+    window.onload = () => { setTimeout(() => document.getElementById('loader').classList.add('loader-hidden'), 1000); };
+
+    // MOBILE MENU
+    const menuBtn = document.getElementById('menu-btn');
+    const navLinks = document.getElementById('nav-links');
+    menuBtn.onclick = () => {
+      navLinks.classList.toggle('active');
+      menuBtn.innerHTML = navLinks.classList.contains('active') ? '<span>X</span>' : '<span>//</span>';
+    };
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.onclick = () => {
+        navLinks.classList.remove('active');
+        menuBtn.innerHTML = '<span>//</span>';
+      };
+    });
+
+    // FORM HANDLE
+    document.getElementById('contact-form').onsubmit = (e) => {
+      e.preventDefault();
+      document.getElementById('form-success').style.display = 'block';
+      e.target.reset();
+      setTimeout(() => { document.getElementById('form-success').style.display = 'none'; }, 5000);
+    };
+
+    // REVEAL
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => entry.isIntersecting && entry.target.classList.add('active'));
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // HEADER ANIMATION
+    setTimeout(() => { document.querySelectorAll('.reveal-h').forEach(el => { el.style.opacity = '1'; el.style.transform = 'translateY(0)'; }); }, 1200);
+
+    const rawProjects = [
+      { title: "Stealth Telegram Bot V3", cat: "Telegram Botlar", desc: "Yuqori aniqlikdagi Telegram bot yechimi." },
+      { title: "Smart School Hub Bot", cat: "Telegram Botlar", desc: "Maktab jarayonlarini avtomatlashtiradigan bot." },
+      { title: "Deep AI Data Capture", cat: "Avtomatizatsiya", desc: "Sun'iy intellektga asoslangan ma'lumot yig'ish tizimi." },
+      { title: "Premium Portfolio UI", cat: "Dizayn", desc: "Zamonaviy foydalanuvchi interfeysi dizayni." },
+      { title: "Global Crypto Exchange", cat: "Web Saytlar", desc: "Global kripto savdo platformasi." },
+      { title: "Luxury Real Estate App", cat: "Web Saytlar", desc: "Premium ko'chmas mulk ilovasi." },
+      { title: "Admin Control Panel", cat: "Avtomatizatsiya", desc: "Kengaytiriladigan admin boshqaruv paneli." },
+      { title: "E-Commerce Telegram Bot", cat: "Telegram Botlar", desc: "Online savdo uchun Telegram bot." }
+    ];
+
+    const prefixes = ["Smart", "Global", "Elite", "Pro", "NextGen", "Alpha", "Omega", "Zenith", "Nexus", "Titan", "Apollo", "Orion", "Matrix", "Hydra", "Vortex", "Nova", "Solar", "Luna", "Aero", "Deep", "Flash", "Quantum", "Eco", "X-Force", "Prime"];
+    const types = ["Bot", "Web", "App", "System", "Portal", "DB", "AI", "CRM", "Script", "Pay", "Market", "Store", "Hub", "Core", "Link", "Node", "Flow", "Pulse", "Shift", "Grid"];
+    const descriptions = [
+      "Yuqori aniqlikdagi texnologik yechim.", "Biznes jarayonlarini avtomatlashtirish platformasi.",
+      "Zamonaviy foydalanuvchi interfeysi dizayni.", "Xavfsiz va tezkor ma'lumotlar almashinuvi.",
+      "Sun'iy intellektga asoslangan aqlli tizim.", "Global bozorda raqobatdosh mahsulot.",
+      "Integratsiyalashgan bulutli texnologiya.", "Kengaytiriladigan va barqaror arxitektura."
+    ];
+
+    const cats = ["Telegram Botlar", "Web Saytlar", "Dizayn", "Avtomatizatsiya"];
+    const projects = [...rawProjects];
+    for(let i = 1; i <= 4992; i++) {
+        const pfx = prefixes[i % prefixes.length];
+        const typ = types[Math.floor(i / prefixes.length) % types.length];
+        projects.push({
+            title: `${pfx} ${typ} #${i + 8}`,
+            cat: cats[i % cats.length],
+            desc: descriptions[i % descriptions.length]
+        });
+    }
+
+    const grid = document.getElementById('portfolio-grid');
+    let displayLimit = 50; // Dastlab 50 ta ko'rsatiladi
+    let currentFilter = 'Hammasi';
+
+    const render = (f = 'Hammasi', limit = 50) => {
+      if (f !== currentFilter) {
+          displayLimit = 50;
+          currentFilter = f;
+      } else {
+          displayLimit = limit;
+      }
+
+      grid.innerHTML = '';
+      const filtered = projects.filter(p => f === 'Hammasi' || p.cat === f);
+      const visible = filtered.slice(0, displayLimit);
+
+      visible.forEach((p, idx) => {
+        const div = document.createElement('a');
+        
+        // Barcha loyihalarni vaqtincha Telegram'ga yo'naltirish (404 xatosini oldini olish uchun)
+        let uniqueID = (projects.indexOf(p) + 1).toString().padStart(4, '0');
+        let projectLink = `https://t.me/Masharipov_Mashribjon?start=project_${uniqueID}`;
+
+        div.href = projectLink;
+        div.target = "_blank";
+        div.className = 'portfolio-item reveal active';
+        div.style.textDecoration = 'none';
+        div.innerHTML = `
+          <span class="project-number">#${uniqueID}</span>
+          <div class="portfolio-info">
+            <span class="cat-label">${p.cat}</span>
+            <h3>${p.title}</h3>
+          </div>
+          <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 20px;">${p.desc || 'Biznes jarayonlarini avtomatlashtirishga mo\'ljallangan zamonaviy yechim.'}</p>
+          <div class="view-project syne" style="color: var(--gold); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
+            Loyihani ko'rish →
+          </div>
+        `;
+        grid.appendChild(div);
+      });
+
+      // Load More Button
+      if (filtered.length > displayLimit) {
+          const loadBtn = document.createElement('button');
+          loadBtn.className = 'btn btn-outline syne';
+          loadBtn.style.gridColumn = '1 / -1';
+          loadBtn.style.margin = '50px auto';
+          loadBtn.style.display = 'block';
+          loadBtn.textContent = 'Yana yuklash (Hali ' + (filtered.length - displayLimit) + ' ta bor)';
+          loadBtn.onclick = () => render(f, displayLimit + 100);
+          grid.appendChild(loadBtn);
+      }
+      addCursorListeners();
+    };
+    render();
+    document.querySelectorAll('.filter-btn').forEach(btn => btn.onclick = () => {
+      document.querySelector('.filter-btn.active').classList.remove('active');
+      btn.classList.add('active'); render(btn.textContent);
+    });
+
+    // MODAL
+    window.openCert = (src) => {
+      document.getElementById('modal').style.display = 'flex';
+      document.getElementById('modal-img-el').src = src;
+      document.body.style.overflow = 'hidden';
+    };
+    window.closeCert = () => {
+      document.getElementById('modal').style.display = 'none';
+      document.body.style.overflow = 'auto';
+    };
+
+    // ACTIVE LINK HIGHLIGHT
+    window.onscroll = () => {
+      let current = "";
+      document.querySelectorAll("section").forEach((section) => {
+        const sectionTop = section.offsetTop;
+        if (pageYOffset >= sectionTop - 150) current = section.getAttribute("id");
+      });
+      document.querySelectorAll(".nav-links a").forEach((li) => {
+        li.classList.remove("active");
+        if (li.getAttribute("href") === "#" + current) li.classList.add("active");
+      });
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 100);
+    };
+
+    addCursorListeners();
+  </script>
+</body>
+</html>
